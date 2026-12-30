@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Página não encontrada, Carros de Leilão PT</title>
-<meta name="description" content="Compramos carros no leilão europeu por ti, com preço final fechado antes da compra. Vê 24 carros e carrinhas e fala connosco por Instagram.">
+<meta name="description" content="Compramos carros no leilão europeu por ti, com preço final fechado antes da compra. Vê 1878 carros e carrinhas e fala connosco por Instagram.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#58B8FF">
@@ -51,14 +51,15 @@ h2{font-weight:900;font-size:clamp(34px,4.6vw,60px);line-height:1;letter-spacing
 .lista{padding:clamp(28px,3.6vw,48px) var(--g) clamp(48px,6vw,84px)}
 .vans{background:var(--noite);color:var(--frio);padding:clamp(48px,6vw,84px) var(--g)}
 
-.filtros{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;margin-bottom:clamp(34px,4.4vw,58px)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-height:44px;padding:8px 17px;border:0;background:#fff;font-weight:500;font-size:15px;cursor:pointer;border-radius:0 12px 0 0}
-.chips button:hover{background:#DCEBF7}.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
-.filtros input,.filtros select{min-height:44px;border:0;background:#fff;padding:8px 14px;border-radius:0 12px 0 0;font-size:16px}
-.filtros input{flex:1 1 130px}.filtros select{cursor:pointer}
-#conta{flex-basis:100%;font-size:15px;color:#3E4C5C}
-
+.busca{background:#fff;border-radius:0 34px 0 0;padding:clamp(16px,2.2vw,28px);margin-bottom:clamp(34px,4.4vw,58px)}
+.abas{display:flex;flex-wrap:wrap;gap:0 26px;border-bottom:1px solid #C9D4DF;margin-bottom:18px}.abas button{min-height:48px;border:0;border-bottom:4px solid transparent;background:none;padding:8px 0;font-weight:500;cursor:pointer;margin-bottom:-1px}.abas button:hover{border-color:#C9D4DF}.abas button[aria-pressed=true]{border-color:var(--azul);font-weight:800}.abas span{font-weight:400;font-size:14px;color:#3E4C5C}
+.busca label span{display:block;font-size:14px;color:#3E4C5C;margin-bottom:4px}.busca input,.busca select{width:100%;min-height:48px;border:0;background:var(--frio);padding:8px 14px;border-radius:0 12px 0 0;font-size:16px}.busca select{cursor:pointer}.busca select:disabled{color:#6B7885;cursor:default}
+.linha1{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:14px}
+.mais{margin-top:6px}.mais summary{display:inline-flex;align-items:center;min-height:48px;font-weight:600;cursor:pointer;list-style:none}.mais summary::-webkit-details-marker{display:none}.mais summary::after{content:"";width:9px;height:9px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-left:12px}.mais[open] summary::after{transform:translateY(3px) rotate(225deg)}.mais summary b{margin-left:6px}
+.campos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.res{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;margin-top:14px;min-height:44px;font-size:15px}#limpa{min-height:44px;border:0;background:none;font-weight:600;text-decoration:underline;text-underline-offset:5px;cursor:pointer;padding:0}
+.lst{border-top:1px solid #C9D4DF}.it{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.3fr) minmax(0,1fr) auto;gap:6px 26px;align-items:center;border-bottom:1px solid #C9D4DF;padding:18px 0;position:relative}.it:hover{background:#E9F1F8}.it h3{font-weight:800;font-size:22px;line-height:1.15;letter-spacing:-.03em}.it h3 a{text-decoration:none}.it h3 a::after{content:"";position:absolute;inset:0}.it p{font-size:15px;color:#3E4C5C}.it .preco{margin:0;color:var(--ink)}.it .preco b{font-size:25px}.it .btn{position:relative;z-index:1}.it em{font-style:normal;font-weight:600;color:var(--ink)}
+#vermais{margin:28px 0 0}#stkem{margin-top:18px}
 .grelha{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3vw,44px) clamp(16px,1.8vw,26px)}
 .car{display:flex;flex-direction:column}.car[hidden],.bloco[hidden]{display:none}
 .palco{display:grid;place-items:end center;position:relative;aspect-ratio:1.28;overflow:hidden;background:linear-gradient(116deg,transparent 62%,var(--claro) 62.2%) var(--azul);padding:0 3% 7%;container-type:inline-size}
@@ -119,7 +120,11 @@ dialog .dito{bottom:auto;top:104px}
 .nota{font-size:14px;margin-top:12px}
 
 @media(max-width:1000px){.grelha{grid-template-columns:repeat(2,minmax(0,1fr))}.como ol{grid-template-columns:repeat(2,minmax(0,1fr))}header nav{display:none}header .btn{margin-left:auto}}
-@media(max-width:760px){
+nav a{white-space:nowrap}
+@media(max-width:1260px){nav a[href="/#carrinhas"]{display:none}}
+@media(max-width:1100px){nav a[href="/#portugal"]{display:none}}
+@media(max-width:1000px){.campos{grid-template-columns:repeat(3,minmax(0,1fr))}.it{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}.it .btn{justify-self:start}}
+@media(max-width:760px){.campos{grid-template-columns:repeat(2,minmax(0,1fr))}.it{grid-template-columns:minmax(0,1fr)}
 .hero .dentro{grid-template-columns:minmax(0,1fr)}.hero{background:linear-gradient(160deg,transparent 60%,var(--claro) 60.1%) var(--azul)}.hero{padding-bottom:92px}.hero::after{display:none}
 h1 b{font-size:clamp(92px,31vw,190px)}.hcar img{width:108%}.hcar span{margin-left:0}
 .precos .dentro,.duas{grid-template-columns:minmax(0,1fr)}
@@ -127,15 +132,16 @@ h1 b{font-size:clamp(92px,31vw,190px)}.hcar img{width:108%}.hcar span{margin-lef
 dialog{max-height:100dvh;height:100dvh;border-radius:0}.fila img{height:auto;aspect-ratio:4/3}
 .compra{position:sticky;bottom:0;z-index:2;background:var(--frio);padding:12px 0;grid-row:auto}}
 @media(max-width:600px){.grelha{grid-template-columns:minmax(0,1fr);gap:42px}header .btn{display:none}.flutua{display:inline-flex}.precos ul{columns:1}
-.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scrollbar-width:none}.chips button{flex:none}.filtros .chips{flex-basis:calc(100% + 2*var(--g))}.filtros select{flex:1 1 150px}}
+.linha1{grid-template-columns:minmax(0,1fr)}.abas{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.abas button{text-align:left;font-size:15px}}
 @media(max-width:480px){.como ol{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.palco.nua{text-decoration:none;place-items:end start;aspect-ratio:1.42;padding:0 5% 5%}.palco.nua::before{top:24%}.palco.nua span{position:relative;font-weight:500;font-size:15px;color:var(--ink)}.lpt:nth-child(3n) .palco.nua span{color:#fff}
 @media(max-width:600px){.flutua{bottom:76px}body>.dito{bottom:142px}footer{padding-bottom:150px}}
 </style>
 </head>
 <body>
-<header><div class="dentro"><img src="/img/logo-azul.svg" alt="Carros de Leilão PT" width="615" height="80"><nav aria-label="Secções"><a href="/#catalogo">Carros</a><a href="/#carrinhas">Carrinhas elétricas</a><a href="/#como">Como funciona</a></nav><a class="btn peq" href="https://www.instagram.com/carrosdeleilao.pt/" data-ig="carrosdeleilao.pt" data-msg="Olá! Vi o vosso site e gostava de saber mais sobre comprar um carro em leilão europeu." data-ref="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.2" cy="6.800" r="1.300" fill="currentColor"/></svg>Instagram</a></div></header>
+<header><div class="dentro"><img src="/img/logo-azul.svg" alt="Carros de Leilão PT" width="615" height="80"><nav aria-label="Secções"><a href="/#catalogo">Carros</a><a href="/#stock">Stock na Europa</a><a href="/#portugal">Leilões em Portugal</a><a href="/#carrinhas">Carrinhas elétricas</a><a href="/#como">Como funciona</a></nav><a class="btn peq" href="https://www.instagram.com/carrosdeleilao.pt/" data-ig="carrosdeleilao.pt" data-msg="Olá! Vi o vosso site e gostava de saber mais sobre comprar um carro em leilão europeu." data-ref="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.2" cy="6.800" r="1.300" fill="currentColor"/></svg>Instagram</a></div></header>
 <main><section class="pedir"><div class="dentro"><div><h1>Esta página não existe</h1><p><a href="/">Ver os carros</a></p></div></div></section></main>
-<footer><div class="dentro"><img src="/img/logo-escuro.svg" alt="Carros de Leilão PT" width="615" height="80"><p>Compramos carros em leilão europeu por encomenda. Viaturas disponíveis salvo venda. Os valores de mercado são pedidos em anúncios vistos a 27/12/2026 e podem ter mudado.</p><a href="https://www.instagram.com/carrosdeleilao.pt/" target="_blank" rel="noopener">@carrosdeleilao.pt</a></div></footer>
+<footer><div class="dentro"><img src="/img/logo-escuro.svg" alt="Carros de Leilão PT" width="615" height="80"><p>Compramos carros em leilão europeu por encomenda. Viaturas disponíveis salvo venda. Os valores do stock na Europa são de 30/12/2026. Os valores de mercado são pedidos em anúncios vistos a 28/12/2026 e podem ter mudado.</p><a href="https://www.instagram.com/carrosdeleilao.pt/" target="_blank" rel="noopener">@carrosdeleilao.pt</a></div></footer>
 <a class="btn flutua" href="https://www.instagram.com/carrosdeleilao.pt/" data-ig="carrosdeleilao.pt" data-msg="Olá! Vi o vosso site e gostava de saber mais sobre comprar um carro em leilão europeu." data-ref="" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.2" cy="6.800" r="1.300" fill="currentColor"/></svg>Instagram</a>
 </body></html>
